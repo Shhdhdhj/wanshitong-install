@@ -1,12 +1,42 @@
 {
   "schemaVersion": 2,
   "mode": "daily-originals",
-  "publishedFor": "2026-11-28",
-  "publishedAt": "2026-11-28T03:53:21+00:00",
-  "currentId": "original-2f4636c06c82fd9720ed",
+  "publishedFor": "2026-11-29",
+  "publishedAt": "2026-11-29T03:01:46+00:00",
+  "currentId": "original-c663deaa20103fb0c500",
   "isReview": false,
   "libraryNotice": "每天联网发现并发布一篇未发布过的原文，按原文内容去重；不自动生成翻译或解读。现有12篇详解保留。来源失败或暂未发现新篇时保留上次内容，不循环冒充新篇。手机仅缓存最近内容，历史去重记录保存在网站任务中。",
   "cards": [
+    {
+      "id": "original-c663deaa20103fb0c500",
+      "kind": "original",
+      "category": "金刚经",
+      "title": "金剛般若波羅蜜經 (鳩摩羅什)（节选） · 正信希有分第六『生正信心，最為希有』",
+      "author": "鸠摩罗什译",
+      "work": "金剛般若波羅蜜經 (鳩摩羅什)（节选）",
+      "era": "古籍电子转录，具体时代与版本请核对来源",
+      "original": "佛告須菩提：「莫作是說。如來滅後，後五百歲，有持戒修福者，於此章句能生信心，\n以此為實，當知是人不於一佛、二佛、三四五佛而種善根，已於無量千萬佛所種諸善根，\n聞是章句，乃至一念生淨信者，須菩提！如來悉知悉見，是諸眾生得如是無量福德。\n何以故？是諸眾生無復我相、人相、眾生相、壽者相。」",
+      "translation": [],
+      "sections": [],
+      "editedAt": "2026-11-29",
+      "commentaryAuthor": "原文自动选编",
+      "commentaryNotice": "此页仅摘取来源原文，未生成翻译、解读或名家评论。",
+      "question": "",
+      "minutes": 1,
+      "source": {
+        "type": "wikisource",
+        "page": "金剛般若波羅蜜經 (鳩摩羅什)",
+        "url": "https://zh.wikisource.org/wiki/%E9%87%91%E5%89%9B%E8%88%AC%E8%8B%A5%E6%B3%A2%E7%BE%85%E8%9C%9C%E7%B6%93%20%28%E9%B3%A9%E6%91%A9%E7%BE%85%E4%BB%80%29",
+        "label": "维基文库 · 古籍电子转录",
+        "license": "古代原文属公有领域；电子转录与页面信息依维基文库许可",
+        "revision": "2621253",
+        "sourceUpdatedAt": "2025-11-22T15:03:26Z",
+        "snapshotURL": "https://zh.wikisource.org/w/index.php?oldid=2621253",
+        "verifiedAt": "2026-11-29T03:01:46+00:00",
+        "quoteSHA256": "cced9b9ebdb4f67ca6a1749b7afa768baea00fcb31bc98ea9b1f0bef2cfb0226"
+      },
+      "contentHash": "c663deaa20103fb0c5007526666c83609987ee09eff5a1cd9a4cd92c5b816a5b"
+    },
     {
       "id": "original-2f4636c06c82fd9720ed",
       "kind": "original",
@@ -1372,5 +1402,5 @@
     }
   ],
   "verificationErrors": [],
-  "totalOriginalsPublished": 28
+  "totalOriginalsPublished": 29
 }
