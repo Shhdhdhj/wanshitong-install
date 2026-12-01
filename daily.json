@@ -1,12 +1,42 @@
 {
   "schemaVersion": 2,
   "mode": "daily-originals",
-  "publishedFor": "2026-11-30",
-  "publishedAt": "2026-11-30T03:24:48+00:00",
-  "currentId": "original-6085443126eb2599f5e2",
+  "publishedFor": "2026-12-01",
+  "publishedAt": "2026-12-01T10:50:45+00:00",
+  "currentId": "original-8c0de7b33aed8a7b297e",
   "isReview": false,
   "libraryNotice": "每天联网发现并发布一篇未发布过的原文，按原文内容去重；不自动生成翻译或解读。现有12篇详解保留。来源失败或暂未发现新篇时保留上次内容，不循环冒充新篇。手机仅缓存最近内容，历史去重记录保存在网站任务中。",
   "cards": [
+    {
+      "id": "original-8c0de7b33aed8a7b297e",
+      "kind": "original",
+      "category": "诗词",
+      "title": "八月十五夜贈張功曹",
+      "author": "韓愈",
+      "work": "八月十五夜贈張功曹",
+      "era": "古籍电子转录，具体时代与版本请核对来源",
+      "original": "纖雲四卷天無河，清風吹空月舒波。沙平水息聲影絕，一杯相屬君當歌。君歌聲酸辭且苦，不能聽終淚如雨。洞庭連天九疑高，蛟龍出沒猩鼯號。十生九死到官所，幽居默默如藏逃。下床畏蛇食畏藥，海氣濕蟄熏腥臊。昨者州前捶大鼓，嗣皇繼聖登夔臯。赦書一日行萬里，罪從大辟皆除死。遷者追回流者還，滌瑕蕩垢朝清班。州家申名使家抑，坎軻祗得移荊蠻。判司卑官不堪說，未免捶楚塵埃間。同時輩流多上道，天路幽險難追攀。君歌且休聽我歌，我歌今與君殊科。一年明月今宵多，人生由命非由他，有酒不飲奈明何！",
+      "translation": [],
+      "sections": [],
+      "editedAt": "2026-12-01",
+      "commentaryAuthor": "原文自动选编",
+      "commentaryNotice": "此页仅摘取来源原文，未生成翻译、解读或名家评论。",
+      "question": "",
+      "minutes": 1,
+      "source": {
+        "type": "wikisource",
+        "page": "八月十五夜贈張功曹",
+        "url": "https://zh.wikisource.org/wiki/%E5%85%AB%E6%9C%88%E5%8D%81%E4%BA%94%E5%A4%9C%E8%B4%88%E5%BC%B5%E5%8A%9F%E6%9B%B9",
+        "label": "维基文库 · 古籍电子转录",
+        "license": "古代原文属公有领域；电子转录与页面信息依维基文库许可",
+        "revision": "480072",
+        "sourceUpdatedAt": "2016-07-18T02:34:14Z",
+        "snapshotURL": "https://zh.wikisource.org/w/index.php?oldid=480072",
+        "verifiedAt": "2026-12-01T10:50:45+00:00",
+        "quoteSHA256": "a78eabc27b3c384f1d1d639f921f0ec83363bcc820bcef5a04c8307bcd48fddf"
+      },
+      "contentHash": "8c0de7b33aed8a7b297e228344b1a43b448ca6909dbf13a3f1ccd7bb8f10b2b0"
+    },
     {
       "id": "original-6085443126eb2599f5e2",
       "kind": "original",
@@ -1431,5 +1461,5 @@
     }
   ],
   "verificationErrors": [],
-  "totalOriginalsPublished": 30
+  "totalOriginalsPublished": 31
 }
