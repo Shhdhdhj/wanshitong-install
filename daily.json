@@ -1,12 +1,42 @@
 {
   "schemaVersion": 2,
   "mode": "daily-originals",
-  "publishedFor": "2026-12-03",
-  "publishedAt": "2026-12-02T17:26:00+00:00",
-  "currentId": "original-7c2c8031a5476c0019f4",
+  "publishedFor": "2026-12-04",
+  "publishedAt": "2026-12-03T21:31:57+00:00",
+  "currentId": "original-52c612de4bf4a7bc5cad",
   "isReview": false,
   "libraryNotice": "每天联网发现并发布一篇未发布过的原文，按原文内容去重；不自动生成翻译或解读。现有12篇详解保留。来源失败或暂未发现新篇时保留上次内容，不循环冒充新篇。手机仅缓存最近内容，历史去重记录保存在网站任务中。",
   "cards": [
+    {
+      "id": "original-52c612de4bf4a7bc5cad",
+      "kind": "original",
+      "category": "王阳明",
+      "title": "傳習錄/卷上（节选） · 4",
+      "author": "王守仁及门人；该段具体题署见原书",
+      "work": "傳習錄/卷上（节选）",
+      "era": "古籍电子转录，具体时代与版本请核对来源",
+      "original": "先生曰：「若只是溫清之節、奉養之宜，可一日、二日講之而盡。用得甚學問思辨？惟於：溫清時，也只要此心純乎天理之極；奉養時，也只要此心純乎天理之極。此則非有學問思辨之功，將不免於毫釐千里之繆。所以雖在聖人，猶加『精一』之訓。若只是那些儀節求得是當，便謂至善；即如今扮戲子，扮得許多溫清、奉養的儀節是當，亦可謂之至善矣。」愛於是日又有省。",
+      "translation": [],
+      "sections": [],
+      "editedAt": "2026-12-04",
+      "commentaryAuthor": "原文自动选编",
+      "commentaryNotice": "此页仅摘取来源原文，未生成翻译、解读或名家评论。",
+      "question": "",
+      "minutes": 1,
+      "source": {
+        "type": "wikisource",
+        "page": "傳習錄/卷上",
+        "url": "https://zh.wikisource.org/wiki/%E5%82%B3%E7%BF%92%E9%8C%84/%E5%8D%B7%E4%B8%8A",
+        "label": "维基文库 · 古籍电子转录",
+        "license": "古代原文属公有领域；电子转录与页面信息依维基文库许可",
+        "revision": "2603592",
+        "sourceUpdatedAt": "2025-10-05T05:47:40Z",
+        "snapshotURL": "https://zh.wikisource.org/w/index.php?oldid=2603592",
+        "verifiedAt": "2026-12-03T21:31:57+00:00",
+        "quoteSHA256": "db8666ae39aa75a78d28ef28560d7030d651bef975e12f3a4970277da7c7c8de"
+      },
+      "contentHash": "52c612de4bf4a7bc5cad02174b11e1297d49bb537dde308704d7e384aeff70a6"
+    },
     {
       "id": "original-7c2c8031a5476c0019f4",
       "kind": "original",
@@ -1491,5 +1521,5 @@
     }
   ],
   "verificationErrors": [],
-  "totalOriginalsPublished": 32
+  "totalOriginalsPublished": 33
 }
