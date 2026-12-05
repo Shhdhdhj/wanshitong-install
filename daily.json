@@ -1,12 +1,42 @@
 {
   "schemaVersion": 2,
   "mode": "daily-originals",
-  "publishedFor": "2026-12-04",
-  "publishedAt": "2026-12-03T21:31:57+00:00",
-  "currentId": "original-52c612de4bf4a7bc5cad",
+  "publishedFor": "2026-12-05",
+  "publishedAt": "2026-12-05T03:38:24+00:00",
+  "currentId": "original-d65fb9867a10d6ab86d0",
   "isReview": false,
   "libraryNotice": "每天联网发现并发布一篇未发布过的原文，按原文内容去重；不自动生成翻译或解读。现有12篇详解保留。来源失败或暂未发现新篇时保留上次内容，不循环冒充新篇。手机仅缓存最近内容，历史去重记录保存在网站任务中。",
   "cards": [
+    {
+      "id": "original-d65fb9867a10d6ab86d0",
+      "kind": "original",
+      "category": "禅宗",
+      "title": "六祖壇經/付囑品（节选） · 正文",
+      "author": "传统题慧能说法；具体版本见原文页",
+      "work": "六祖壇經/付囑品（节选）",
+      "era": "古籍电子转录，具体时代与版本请核对来源",
+      "original": "師曰：『吾於大梵寺說法以至於今，抄錄流行，目曰：「法寶壇經」，汝等守護，遞相傳授，度諸群生，但依此說，是名正法。今為汝等說法，不付其衣，蓋為汝等信根淳熟，決定無疑堪任大事。然據先祖達摩大師付授偈意，衣不合傳。偈曰：",
+      "translation": [],
+      "sections": [],
+      "editedAt": "2026-12-05",
+      "commentaryAuthor": "原文自动选编",
+      "commentaryNotice": "此页仅摘取来源原文，未生成翻译、解读或名家评论。",
+      "question": "",
+      "minutes": 1,
+      "source": {
+        "type": "wikisource",
+        "page": "六祖壇經/付囑品",
+        "url": "https://zh.wikisource.org/wiki/%E5%85%AD%E7%A5%96%E5%A3%87%E7%B6%93/%E4%BB%98%E5%9B%91%E5%93%81",
+        "label": "维基文库 · 古籍电子转录",
+        "license": "古代原文属公有领域；电子转录与页面信息依维基文库许可",
+        "revision": "2638016",
+        "sourceUpdatedAt": "2025-12-31T08:53:02Z",
+        "snapshotURL": "https://zh.wikisource.org/w/index.php?oldid=2638016",
+        "verifiedAt": "2026-12-05T03:38:24+00:00",
+        "quoteSHA256": "bbd6ec57ce8302974728b190588ac7d5119bf5ae51df57e9e7837fd1035d5b58"
+      },
+      "contentHash": "d65fb9867a10d6ab86d0ca421be089e39e00bd9147098691acdc0603f5b1f57c"
+    },
     {
       "id": "original-52c612de4bf4a7bc5cad",
       "kind": "original",
@@ -1521,5 +1551,5 @@
     }
   ],
   "verificationErrors": [],
-  "totalOriginalsPublished": 33
+  "totalOriginalsPublished": 34
 }
