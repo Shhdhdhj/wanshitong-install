@@ -1,12 +1,41 @@
 {
   "schemaVersion": 2,
   "mode": "daily-originals",
-  "publishedFor": "2026-12-06",
-  "publishedAt": "2026-12-06T03:13:22+00:00",
-  "currentId": "original-e99f3afeb907f9c428ed",
+  "publishedFor": "2026-12-07",
+  "publishedAt": "2026-12-07T03:25:30+00:00",
+  "currentId": "original-2b1b7e5f0230d1dfb4d7",
   "isReview": false,
   "libraryNotice": "每天联网发现并发布一篇未发布过的原文，按原文内容去重；不自动生成翻译或解读。现有12篇详解保留。来源失败或暂未发现新篇时保留上次内容，不循环冒充新篇。手机仅缓存最近内容，历史去重记录保存在网站任务中。",
   "cards": [
+    {
+      "id": "original-2b1b7e5f0230d1dfb4d7",
+      "kind": "original",
+      "category": "声学 / NVH",
+      "title": "University Physics Volume 1 · 17-2-speed-of-sound · 17-2-speed-of-sound",
+      "author": "Samuel J. Ling、Jeff Sanny、William Moebs",
+      "work": "University Physics Volume 1 · 17-2-speed-of-sound",
+      "era": "OpenStax 现代物理教材",
+      "original": "One of the more important properties of sound is that its speed is nearly independent of the frequency. This independence is certainly true in open air for sounds in the audible range. If this independence were not true, you would certainly notice it for music played by a marching band in a football stadium, for example. Suppose that high-frequency sounds traveled faster—then the farther you were from the band, the more the sound from the low-pitch instruments would lag that from the high-pitch ones. But the music from all instruments arrives in cadence independent of distance, so all frequencies must travel at nearly the same speed. Recall that",
+      "translation": [],
+      "sections": [],
+      "editedAt": "2026-12-07",
+      "commentaryAuthor": "原文自动选编",
+      "commentaryNotice": "此页仅摘取来源原文，未生成翻译、解读或名家评论。",
+      "question": "",
+      "minutes": 2,
+      "source": {
+        "type": "html",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound",
+        "label": "OpenStax · University Physics Volume 1",
+        "license": "CC BY 4.0；Samuel J. Ling、Jeff Sanny、William Moebs",
+        "revision": null,
+        "sourceUpdatedAt": null,
+        "snapshotURL": "https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound",
+        "verifiedAt": "2026-12-07T03:25:30+00:00",
+        "quoteSHA256": "021e6179cccecad7e711714e66a007545cd70b0f310081eb1e1c35a58e853f05"
+      },
+      "contentHash": "2b1b7e5f0230d1dfb4d78d8fbd32c68a3e26c1b30ded6f4dd30909c7351ab0dc"
+    },
     {
       "id": "original-e99f3afeb907f9c428ed",
       "kind": "original",
@@ -1581,5 +1610,5 @@
     }
   ],
   "verificationErrors": [],
-  "totalOriginalsPublished": 35
+  "totalOriginalsPublished": 36
 }
