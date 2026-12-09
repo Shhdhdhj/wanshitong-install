@@ -1,12 +1,42 @@
 {
   "schemaVersion": 2,
   "mode": "daily-originals",
-  "publishedFor": "2026-12-08",
-  "publishedAt": "2026-12-08T07:39:50+00:00",
-  "currentId": "original-ab76ee5a986b1320176e",
+  "publishedFor": "2026-12-09",
+  "publishedAt": "2026-12-09T06:43:34+00:00",
+  "currentId": "original-fc7437162dd76c1f11b5",
   "isReview": false,
   "libraryNotice": "每天联网发现并发布一篇未发布过的原文，按原文内容去重；不自动生成翻译或解读。现有12篇详解保留。来源失败或暂未发现新篇时保留上次内容，不循环冒充新篇。手机仅缓存最近内容，历史去重记录保存在网站任务中。",
   "cards": [
+    {
+      "id": "original-fc7437162dd76c1f11b5",
+      "kind": "original",
+      "category": "明代历史",
+      "title": "明史/卷1（节选） · ",
+      "author": "张廷玉等奉敕编修（清修《明史》）",
+      "work": "明史/卷1（节选）",
+      "era": "古籍电子转录，具体时代与版本请核对来源",
+      "original": "十五年春正月，子興用太祖計，遣張天祐等拔和州，檄太祖總其軍。太祖慮諸將不相下，秘其檄，期旦日會廳事。時席尚右，諸將先入，皆踞右，太祖故後至就左。比視事，剖決如流，眾瞠目不能發一語，始稍稍屈。議分工甓城，期三日。太祖工竣，諸將皆後。於是始出檄，南面坐曰：「奉命總諸公兵，今甓城皆後期，如軍法何。」諸將皆惶恐謝。乃搜軍中所掠婦女縱還家，民大悅。元兵十萬攻和，拒守三月，食且盡，而太子禿堅、樞密副使絆住馬、民兵元帥陳埜先分屯新塘、高望、雞籠山以絕餉道。太祖率眾破之，元兵皆走渡江。",
+      "translation": [],
+      "sections": [],
+      "editedAt": "2026-12-09",
+      "commentaryAuthor": "原文自动选编",
+      "commentaryNotice": "此页仅摘取来源原文，未生成翻译、解读或名家评论。",
+      "question": "",
+      "minutes": 1,
+      "source": {
+        "type": "wikisource",
+        "page": "明史/卷1",
+        "url": "https://zh.wikisource.org/wiki/%E6%98%8E%E5%8F%B2/%E5%8D%B71",
+        "label": "维基文库 · 古籍电子转录",
+        "license": "古代原文属公有领域；电子转录与页面信息依维基文库许可",
+        "revision": "2594614",
+        "sourceUpdatedAt": "2025-08-30T13:14:51Z",
+        "snapshotURL": "https://zh.wikisource.org/w/index.php?oldid=2594614",
+        "verifiedAt": "2026-12-09T06:43:34+00:00",
+        "quoteSHA256": "70bf50c34df327b0578716b3c128c2e6abd0d6d6e1a9a9fe4d3ed78edc405e35"
+      },
+      "contentHash": "fc7437162dd76c1f11b558fcc5ee34d41bfaa968981e93d494506115927afded"
+    },
     {
       "id": "original-ab76ee5a986b1320176e",
       "kind": "original",
@@ -1640,5 +1670,5 @@
     }
   ],
   "verificationErrors": [],
-  "totalOriginalsPublished": 37
+  "totalOriginalsPublished": 38
 }
