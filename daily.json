@@ -1,12 +1,42 @@
 {
   "schemaVersion": 2,
   "mode": "daily-originals",
-  "publishedFor": "2026-12-09",
-  "publishedAt": "2026-12-09T06:43:34+00:00",
-  "currentId": "original-fc7437162dd76c1f11b5",
+  "publishedFor": "2026-12-10",
+  "publishedAt": "2026-12-10T10:22:20+00:00",
+  "currentId": "original-f0299b70d500e5fac139",
   "isReview": false,
   "libraryNotice": "每天联网发现并发布一篇未发布过的原文，按原文内容去重；不自动生成翻译或解读。现有12篇详解保留。来源失败或暂未发现新篇时保留上次内容，不循环冒充新篇。手机仅缓存最近内容，历史去重记录保存在网站任务中。",
   "cards": [
+    {
+      "id": "original-f0299b70d500e5fac139",
+      "kind": "original",
+      "category": "王阳明",
+      "title": "傳習錄/卷上（节选） · 5",
+      "author": "王守仁及门人；该段具体题署见原书",
+      "work": "傳習錄/卷上（节选）",
+      "era": "古籍电子转录，具体时代与版本请核对来源",
+      "original": "先生曰：「此已被私欲隔斷，不是知行的本體了。未有知而不行者；知而不行，只是未知。聖賢教人知行，正是安復那本體，不是著你只恁的便罷。故《大學》指個真知行與人看，說『如好好色，如惡惡臭』。見好色，屬知；好好色，屬行。只見那好色時，已自好了；不是見了後，又立個心去好。聞惡臭，屬知；惡惡臭，屬行。只聞那惡臭時，已自惡了；不是聞了後，別立個心去惡。如鼻塞人雖見惡臭在前，鼻中不曾聞得，便亦不甚惡，亦只是不曾知臭。就如稱某人知孝、某人知弟，必是其人已曾行孝、行弟，方可稱他知孝、知弟。不成只是曉得說些孝、弟的話，便可稱為知孝、弟？又如知痛，必已自痛了，方知痛；知寒，必已自寒了；知飢，必已自飢了。知行如何分得開？此便是知行的本體，不曾有私意隔斷的。聖人教人必要是如此，方可謂之知；不然，只是不曾知。此卻是何等緊切著實的工夫？如今苦苦定要說知行做兩個，是甚麼意？某要說做一個，是什麼意？若不知立言宗旨，只管說一個、兩個，亦有甚用？」",
+      "translation": [],
+      "sections": [],
+      "editedAt": "2026-12-10",
+      "commentaryAuthor": "原文自动选编",
+      "commentaryNotice": "此页仅摘取来源原文，未生成翻译、解读或名家评论。",
+      "question": "",
+      "minutes": 1,
+      "source": {
+        "type": "wikisource",
+        "page": "傳習錄/卷上",
+        "url": "https://zh.wikisource.org/wiki/%E5%82%B3%E7%BF%92%E9%8C%84/%E5%8D%B7%E4%B8%8A",
+        "label": "维基文库 · 古籍电子转录",
+        "license": "古代原文属公有领域；电子转录与页面信息依维基文库许可",
+        "revision": "2603592",
+        "sourceUpdatedAt": "2025-10-05T05:47:40Z",
+        "snapshotURL": "https://zh.wikisource.org/w/index.php?oldid=2603592",
+        "verifiedAt": "2026-12-10T10:22:20+00:00",
+        "quoteSHA256": "c448759bb16bd59c1495b466bf44b67d36bef594602e1ecf487d1bf2c64e3f35"
+      },
+      "contentHash": "f0299b70d500e5fac139135e6c9a9c4f9b1ba98e268b0dbeaaab908eecd64af0"
+    },
     {
       "id": "original-fc7437162dd76c1f11b5",
       "kind": "original",
@@ -1670,5 +1700,5 @@
     }
   ],
   "verificationErrors": [],
-  "totalOriginalsPublished": 38
+  "totalOriginalsPublished": 39
 }
