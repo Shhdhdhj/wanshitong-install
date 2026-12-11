@@ -1,12 +1,42 @@
 {
   "schemaVersion": 2,
   "mode": "daily-originals",
-  "publishedFor": "2026-12-10",
-  "publishedAt": "2026-12-10T10:22:20+00:00",
-  "currentId": "original-f0299b70d500e5fac139",
+  "publishedFor": "2026-12-11",
+  "publishedAt": "2026-12-11T11:33:17+00:00",
+  "currentId": "original-dea9dd62b78496490f3c",
   "isReview": false,
   "libraryNotice": "每天联网发现并发布一篇未发布过的原文，按原文内容去重；不自动生成翻译或解读。现有12篇详解保留。来源失败或暂未发现新篇时保留上次内容，不循环冒充新篇。手机仅缓存最近内容，历史去重记录保存在网站任务中。",
   "cards": [
+    {
+      "id": "original-dea9dd62b78496490f3c",
+      "kind": "original",
+      "category": "禅宗",
+      "title": "六祖壇經/付囑品（节选） · 正文",
+      "author": "传统题慧能说法；具体版本见原文页",
+      "work": "六祖壇經/付囑品（节选）",
+      "era": "古籍电子转录，具体时代与版本请核对来源",
+      "original": "師復曰：『汝等若欲成就種智，須達一相三昧，一行三昧。若於一切處而不住相，於彼相中不生憎愛，亦無取捨，不念利益成壞等事，安閒恬靜，虛融澹泊，此名一相三昧。若於一切處行住坐臥，純一直心不動道場，其成淨土，此名一行三昧。若人具二三昧，如地有種，含藏長養，成熟其實，一相一行，亦復如是。我今說法，猶如時雨，普潤大地，汝等佛性，譬諸種子，遇茲沾洽，悉皆發生。承吾旨者，決獲菩提；依吾行者，定證妙果。聽吾偈曰：",
+      "translation": [],
+      "sections": [],
+      "editedAt": "2026-12-11",
+      "commentaryAuthor": "原文自动选编",
+      "commentaryNotice": "此页仅摘取来源原文，未生成翻译、解读或名家评论。",
+      "question": "",
+      "minutes": 1,
+      "source": {
+        "type": "wikisource",
+        "page": "六祖壇經/付囑品",
+        "url": "https://zh.wikisource.org/wiki/%E5%85%AD%E7%A5%96%E5%A3%87%E7%B6%93/%E4%BB%98%E5%9B%91%E5%93%81",
+        "label": "维基文库 · 古籍电子转录",
+        "license": "古代原文属公有领域；电子转录与页面信息依维基文库许可",
+        "revision": "2638016",
+        "sourceUpdatedAt": "2025-12-31T08:53:02Z",
+        "snapshotURL": "https://zh.wikisource.org/w/index.php?oldid=2638016",
+        "verifiedAt": "2026-12-11T11:33:17+00:00",
+        "quoteSHA256": "07e5a65cea58b191454c1ea6ebf1cc74f5e8992a7bc528b35039abf10ed3ec21"
+      },
+      "contentHash": "dea9dd62b78496490f3cca7493e26458503efb5353220326a2d50792602fbf94"
+    },
     {
       "id": "original-f0299b70d500e5fac139",
       "kind": "original",
@@ -1700,5 +1730,5 @@
     }
   ],
   "verificationErrors": [],
-  "totalOriginalsPublished": 39
+  "totalOriginalsPublished": 40
 }
