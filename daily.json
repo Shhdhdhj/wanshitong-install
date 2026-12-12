@@ -1,12 +1,42 @@
 {
   "schemaVersion": 2,
   "mode": "daily-originals",
-  "publishedFor": "2026-12-11",
-  "publishedAt": "2026-12-11T11:33:17+00:00",
-  "currentId": "original-dea9dd62b78496490f3c",
+  "publishedFor": "2026-12-12",
+  "publishedAt": "2026-12-12T11:50:49+00:00",
+  "currentId": "original-b01a7272a398176d15b6",
   "isReview": false,
   "libraryNotice": "每天联网发现并发布一篇未发布过的原文，按原文内容去重；不自动生成翻译或解读。现有12篇详解保留。来源失败或暂未发现新篇时保留上次内容，不循环冒充新篇。手机仅缓存最近内容，历史去重记录保存在网站任务中。",
   "cards": [
+    {
+      "id": "original-b01a7272a398176d15b6",
+      "kind": "original",
+      "category": "金刚经",
+      "title": "金剛般若波羅蜜經 (鳩摩羅什)（节选） · 無得無說分第七『空則無得，寂則無說』",
+      "author": "鸠摩罗什译",
+      "work": "金剛般若波羅蜜經 (鳩摩羅什)（节选）",
+      "era": "古籍电子转录，具体时代与版本请核对来源",
+      "original": "須菩提言：「如我解佛所說義，無有定法，名『阿耨多羅三藐三菩提』，\n亦無有定法，如來可說。\n何以故？如來所說法。皆不可取、不可說；非法，非非法。\n所以者何？一切賢聖，皆以無為法而有差別。」",
+      "translation": [],
+      "sections": [],
+      "editedAt": "2026-12-12",
+      "commentaryAuthor": "原文自动选编",
+      "commentaryNotice": "此页仅摘取来源原文，未生成翻译、解读或名家评论。",
+      "question": "",
+      "minutes": 1,
+      "source": {
+        "type": "wikisource",
+        "page": "金剛般若波羅蜜經 (鳩摩羅什)",
+        "url": "https://zh.wikisource.org/wiki/%E9%87%91%E5%89%9B%E8%88%AC%E8%8B%A5%E6%B3%A2%E7%BE%85%E8%9C%9C%E7%B6%93%20%28%E9%B3%A9%E6%91%A9%E7%BE%85%E4%BB%80%29",
+        "label": "维基文库 · 古籍电子转录",
+        "license": "古代原文属公有领域；电子转录与页面信息依维基文库许可",
+        "revision": "2621253",
+        "sourceUpdatedAt": "2025-11-22T15:03:26Z",
+        "snapshotURL": "https://zh.wikisource.org/w/index.php?oldid=2621253",
+        "verifiedAt": "2026-12-12T11:50:49+00:00",
+        "quoteSHA256": "42813cf0e841dcb23747d8c8d03ee89e957f379b87dd0b8c0a3d31bf48f39878"
+      },
+      "contentHash": "b01a7272a398176d15b6e1e8d595dce3a103523024e55e56b9fa7d1fd3d5c456"
+    },
     {
       "id": "original-dea9dd62b78496490f3c",
       "kind": "original",
@@ -1730,5 +1760,5 @@
     }
   ],
   "verificationErrors": [],
-  "totalOriginalsPublished": 40
+  "totalOriginalsPublished": 41
 }
