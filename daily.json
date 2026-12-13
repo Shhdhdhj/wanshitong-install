@@ -1,12 +1,41 @@
 {
   "schemaVersion": 2,
   "mode": "daily-originals",
-  "publishedFor": "2026-12-12",
-  "publishedAt": "2026-12-12T11:50:49+00:00",
-  "currentId": "original-b01a7272a398176d15b6",
+  "publishedFor": "2026-12-13",
+  "publishedAt": "2026-12-13T09:39:04+00:00",
+  "currentId": "original-922df45d2c8c4517bd85",
   "isReview": false,
   "libraryNotice": "每天联网发现并发布一篇未发布过的原文，按原文内容去重；不自动生成翻译或解读。现有12篇详解保留。来源失败或暂未发现新篇时保留上次内容，不循环冒充新篇。手机仅缓存最近内容，历史去重记录保存在网站任务中。",
   "cards": [
+    {
+      "id": "original-922df45d2c8c4517bd85",
+      "kind": "original",
+      "category": "声学 / NVH",
+      "title": "University Physics Volume 1 · 17-2-speed-of-sound · 17-2-speed-of-sound",
+      "author": "Samuel J. Ling、Jeff Sanny、William Moebs",
+      "work": "University Physics Volume 1 · 17-2-speed-of-sound",
+      "era": "OpenStax 现代物理教材",
+      "original": "Imagine you observe two firework shells explode. You hear the explosion of one as soon as you see it. However, you see the other shell for several milliseconds before you hear the explosion. Explain why this is so.",
+      "translation": [],
+      "sections": [],
+      "editedAt": "2026-12-13",
+      "commentaryAuthor": "原文自动选编",
+      "commentaryNotice": "此页仅摘取来源原文，未生成翻译、解读或名家评论。",
+      "question": "",
+      "minutes": 1,
+      "source": {
+        "type": "html",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound",
+        "label": "OpenStax · University Physics Volume 1",
+        "license": "CC BY 4.0；Samuel J. Ling、Jeff Sanny、William Moebs",
+        "revision": null,
+        "sourceUpdatedAt": null,
+        "snapshotURL": "https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound",
+        "verifiedAt": "2026-12-13T09:39:04+00:00",
+        "quoteSHA256": "109507efaa2e6cc69f066ca883627c47044d5999c26a0f2767e745bb648f1835"
+      },
+      "contentHash": "922df45d2c8c4517bd857896a54c8f305da66a8d034105aa8c93e09216e1b9a9"
+    },
     {
       "id": "original-b01a7272a398176d15b6",
       "kind": "original",
@@ -1760,5 +1789,5 @@
     }
   ],
   "verificationErrors": [],
-  "totalOriginalsPublished": 41
+  "totalOriginalsPublished": 42
 }
