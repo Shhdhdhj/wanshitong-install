@@ -1,12 +1,42 @@
 {
   "schemaVersion": 2,
   "mode": "daily-originals",
-  "publishedFor": "2026-12-13",
-  "publishedAt": "2026-12-13T09:39:04+00:00",
-  "currentId": "original-922df45d2c8c4517bd85",
+  "publishedFor": "2026-12-14",
+  "publishedAt": "2026-12-14T09:58:25+00:00",
+  "currentId": "original-49e252bb65fa363a04eb",
   "isReview": false,
   "libraryNotice": "每天联网发现并发布一篇未发布过的原文，按原文内容去重；不自动生成翻译或解读。现有12篇详解保留。来源失败或暂未发现新篇时保留上次内容，不循环冒充新篇。手机仅缓存最近内容，历史去重记录保存在网站任务中。",
   "cards": [
+    {
+      "id": "original-49e252bb65fa363a04eb",
+      "kind": "original",
+      "category": "诗词",
+      "title": "兵車行",
+      "author": "杜甫",
+      "work": "兵車行",
+      "era": "古籍电子转录，具体时代与版本请核对来源",
+      "original": "車轔轔，馬蕭蕭， 行人弓箭各在腰。\n耶孃（爺娘）妻子走相送，塵埃不見咸陽橋。\n牽衣頓足攔道哭，哭聲直上干雲霄。\n道傍過者問行人，行人但云點行頻。\n或從十五北防河，便至四十西營田。\n去時里正與裹頭，歸來頭白還戍邊。\n邊庭流血成海水，武皇開邊意未已。\n君不聞漢家山東二百州，千村萬落生荊杞。\n縱有健婦把鋤犁，禾生隴畝無東西。\n況復秦兵耐苦戰，被驅不異犬與雞。\n長者雖有問，役夫敢申恨？\n且如今年冬，未休關西卒。\n縣官急索租，租稅從何出？\n信知生男惡，反是生女好。\n生女猶得嫁比鄰，生男埋沒隨百草。\n君不見青海頭，古來白骨無人收。\n新鬼煩冤舊鬼哭，天陰雨濕聲啾啾。",
+      "translation": [],
+      "sections": [],
+      "editedAt": "2026-12-14",
+      "commentaryAuthor": "原文自动选编",
+      "commentaryNotice": "此页仅摘取来源原文，未生成翻译、解读或名家评论。",
+      "question": "",
+      "minutes": 1,
+      "source": {
+        "type": "wikisource",
+        "page": "兵車行",
+        "url": "https://zh.wikisource.org/wiki/%E5%85%B5%E8%BB%8A%E8%A1%8C",
+        "label": "维基文库 · 古籍电子转录",
+        "license": "古代原文属公有领域；电子转录与页面信息依维基文库许可",
+        "revision": "12906498",
+        "sourceUpdatedAt": "2026-11-15T03:24:52Z",
+        "snapshotURL": "https://zh.wikisource.org/w/index.php?oldid=12906498",
+        "verifiedAt": "2026-12-14T09:58:25+00:00",
+        "quoteSHA256": "68eca7331d1e81a28e695f99149e9a00a15dd28ca27df7b846636bf42ccb60bb"
+      },
+      "contentHash": "49e252bb65fa363a04eb8e83b16d39f866ee19e908eb8387cd992836bbe965a7"
+    },
     {
       "id": "original-922df45d2c8c4517bd85",
       "kind": "original",
@@ -1789,5 +1819,5 @@
     }
   ],
   "verificationErrors": [],
-  "totalOriginalsPublished": 42
+  "totalOriginalsPublished": 43
 }
