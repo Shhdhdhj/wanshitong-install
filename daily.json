@@ -1,12 +1,42 @@
 {
   "schemaVersion": 2,
   "mode": "daily-originals",
-  "publishedFor": "2026-12-14",
-  "publishedAt": "2026-12-14T09:58:25+00:00",
-  "currentId": "original-49e252bb65fa363a04eb",
+  "publishedFor": "2026-12-16",
+  "publishedAt": "2026-12-15T16:00:26+00:00",
+  "currentId": "original-b158ce541221a34a2053",
   "isReview": false,
   "libraryNotice": "每天联网发现并发布一篇未发布过的原文，按原文内容去重；不自动生成翻译或解读。现有12篇详解保留。来源失败或暂未发现新篇时保留上次内容，不循环冒充新篇。手机仅缓存最近内容，历史去重记录保存在网站任务中。",
   "cards": [
+    {
+      "id": "original-b158ce541221a34a2053",
+      "kind": "original",
+      "category": "王阳明",
+      "title": "傳習錄/卷上（节选） · 5",
+      "author": "王守仁及门人；该段具体题署见原书",
+      "work": "傳習錄/卷上（节选）",
+      "era": "古籍电子转录，具体时代与版本请核对来源",
+      "original": "先生曰：「此卻失了古人宗旨也。某嘗說：知是行的主意，行是知的功夫；知是行之始，行是知之成。若會得時，只說一個知，已自有行在；只說一個行，已自有知在。古人所以既說一個知，又說一個行者：只為世間有一種人，懵懵懂懂地任意去做，全不解思惟省察，也只是個冥行妄作，所以必說個知，方纔行得是；又有一種人，茫茫蕩蕩懸空去思索，全不肯著實躬行，也只是個揣摸影響，所以必說一個行，方纔知得真。此是古人不得已補偏救弊的說話，若見得這個意時，即一言而足。今人卻就將知行分作兩件去做，以為必先知了，然後能行。我如今且去講習、討論做知的工夫，待知得真了，方去做行的工夫；故遂終身不行，亦遂終身不知。此不是小病痛，其來已非一日矣。某今說個知行合一，正是對病的藥。又不是某鑿空杜撰，知行本體原是如此。今若知得宗旨時，即說兩個亦不妨，亦只是一個。若不會宗旨，便說一個，亦濟得甚事？只是閑說話。」",
+      "translation": [],
+      "sections": [],
+      "editedAt": "2026-12-16",
+      "commentaryAuthor": "原文自动选编",
+      "commentaryNotice": "此页仅摘取来源原文，未生成翻译、解读或名家评论。",
+      "question": "",
+      "minutes": 1,
+      "source": {
+        "type": "wikisource",
+        "page": "傳習錄/卷上",
+        "url": "https://zh.wikisource.org/wiki/%E5%82%B3%E7%BF%92%E9%8C%84/%E5%8D%B7%E4%B8%8A",
+        "label": "维基文库 · 古籍电子转录",
+        "license": "古代原文属公有领域；电子转录与页面信息依维基文库许可",
+        "revision": "2603592",
+        "sourceUpdatedAt": "2025-10-05T05:47:40Z",
+        "snapshotURL": "https://zh.wikisource.org/w/index.php?oldid=2603592",
+        "verifiedAt": "2026-12-15T16:00:26+00:00",
+        "quoteSHA256": "90d0001d804f41276a81269bc33121672b2a9c13e271dd8d0863ae9206977d25"
+      },
+      "contentHash": "b158ce541221a34a2053dbf86fc07a26fb62c842e745b5aa2d5a7cde7eecef9d"
+    },
     {
       "id": "original-49e252bb65fa363a04eb",
       "kind": "original",
@@ -1819,5 +1849,5 @@
     }
   ],
   "verificationErrors": [],
-  "totalOriginalsPublished": 43
+  "totalOriginalsPublished": 44
 }
