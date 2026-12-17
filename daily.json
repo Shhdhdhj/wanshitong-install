@@ -1,12 +1,42 @@
 {
   "schemaVersion": 2,
   "mode": "daily-originals",
-  "publishedFor": "2026-12-16",
-  "publishedAt": "2026-12-15T16:00:26+00:00",
-  "currentId": "original-b158ce541221a34a2053",
+  "publishedFor": "2026-12-17",
+  "publishedAt": "2026-12-17T02:21:05+00:00",
+  "currentId": "original-7faedcdea31d249f9e86",
   "isReview": false,
   "libraryNotice": "每天联网发现并发布一篇未发布过的原文，按原文内容去重；不自动生成翻译或解读。现有12篇详解保留。来源失败或暂未发现新篇时保留上次内容，不循环冒充新篇。手机仅缓存最近内容，历史去重记录保存在网站任务中。",
   "cards": [
+    {
+      "id": "original-7faedcdea31d249f9e86",
+      "kind": "original",
+      "category": "王阳明",
+      "title": "傳習錄/卷上（节选） · 6",
+      "author": "王守仁及门人；该段具体题署见原书",
+      "work": "傳習錄/卷上（节选）",
+      "era": "古籍电子转录，具体时代与版本请核对来源",
+      "original": "先生曰：「子夏篤信聖人，曾子反求諸己。篤信固亦是，然不如反求之切。今既不得於心，安可狃於舊聞，不求是當？就如朱子亦尊信程子，至其不得於心處，亦何嘗茍從？『精一』、『博約』、『盡心』本自與吾說吻合，但未之思耳。朱子『格物』之訓，未免牽合附會，非其本旨。精是一之功，博是約之功，曰仁既明知行合一之說，此可一言而喻。『盡心、知性、知天』是『生知安行』事，『存心、養性、事天』是『學知利行』事，『夭壽不貳，修身以俟』是『困知勉行』事。朱子錯訓『格物』，只為倒看了此意，以『盡心知性』為『物格知至』，要初學便去做『生知安行』事，如何做得？」",
+      "translation": [],
+      "sections": [],
+      "editedAt": "2026-12-17",
+      "commentaryAuthor": "原文自动选编",
+      "commentaryNotice": "此页仅摘取来源原文，未生成翻译、解读或名家评论。",
+      "question": "",
+      "minutes": 1,
+      "source": {
+        "type": "wikisource",
+        "page": "傳習錄/卷上",
+        "url": "https://zh.wikisource.org/wiki/%E5%82%B3%E7%BF%92%E9%8C%84/%E5%8D%B7%E4%B8%8A",
+        "label": "维基文库 · 古籍电子转录",
+        "license": "古代原文属公有领域；电子转录与页面信息依维基文库许可",
+        "revision": "2603592",
+        "sourceUpdatedAt": "2025-10-05T05:47:40Z",
+        "snapshotURL": "https://zh.wikisource.org/w/index.php?oldid=2603592",
+        "verifiedAt": "2026-12-17T02:21:05+00:00",
+        "quoteSHA256": "5109771674aa7c05d9a7ce12c2e6ac610de83e62411ea4a3b7bbcec34576a90d"
+      },
+      "contentHash": "7faedcdea31d249f9e8673fa91131e5ce0a8656235e22cc24571311548e73042"
+    },
     {
       "id": "original-b158ce541221a34a2053",
       "kind": "original",
@@ -1849,5 +1879,5 @@
     }
   ],
   "verificationErrors": [],
-  "totalOriginalsPublished": 44
+  "totalOriginalsPublished": 45
 }
