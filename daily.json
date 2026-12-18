@@ -1,12 +1,42 @@
 {
   "schemaVersion": 2,
   "mode": "daily-originals",
-  "publishedFor": "2026-12-17",
-  "publishedAt": "2026-12-17T02:21:05+00:00",
-  "currentId": "original-7faedcdea31d249f9e86",
+  "publishedFor": "2026-12-18",
+  "publishedAt": "2026-12-18T01:28:59+00:00",
+  "currentId": "original-ad4e2b095e0361f11f41",
   "isReview": false,
   "libraryNotice": "每天联网发现并发布一篇未发布过的原文，按原文内容去重；不自动生成翻译或解读。现有12篇详解保留。来源失败或暂未发现新篇时保留上次内容，不循环冒充新篇。手机仅缓存最近内容，历史去重记录保存在网站任务中。",
   "cards": [
+    {
+      "id": "original-ad4e2b095e0361f11f41",
+      "kind": "original",
+      "category": "禅宗",
+      "title": "六祖壇經/付囑品（节选） · 正文",
+      "author": "传统题慧能说法；具体版本见原文页",
+      "work": "六祖壇經/付囑品（节选）",
+      "era": "古籍电子转录，具体时代与版本请核对来源",
+      "original": "師曰：『吾滅後五六年，當有一人，欲取吾首。聽吾讖曰：「頭上養親，口裡須餐，遇滿之難，楊柳為官。」』\n又云：「吾去七十年，有二菩薩從東方來，一出家、一在家。同時興化，建立吾宗，締緝伽藍，昌隆法嗣。」\n問曰：『未知從上佛祖應現已來，傳授幾代，願垂開示。』\n師云：『古佛應世，已無數量，不可計也。今以七佛為始。過去莊嚴劫毗婆尸佛、尸棄佛、毗舍浮佛；今賢劫拘留孫佛、拘那含牟尼佛、迦葉佛、釋迦文佛是為七佛。』",
+      "translation": [],
+      "sections": [],
+      "editedAt": "2026-12-18",
+      "commentaryAuthor": "原文自动选编",
+      "commentaryNotice": "此页仅摘取来源原文，未生成翻译、解读或名家评论。",
+      "question": "",
+      "minutes": 1,
+      "source": {
+        "type": "wikisource",
+        "page": "六祖壇經/付囑品",
+        "url": "https://zh.wikisource.org/wiki/%E5%85%AD%E7%A5%96%E5%A3%87%E7%B6%93/%E4%BB%98%E5%9B%91%E5%93%81",
+        "label": "维基文库 · 古籍电子转录",
+        "license": "古代原文属公有领域；电子转录与页面信息依维基文库许可",
+        "revision": "2638016",
+        "sourceUpdatedAt": "2025-12-31T08:53:02Z",
+        "snapshotURL": "https://zh.wikisource.org/w/index.php?oldid=2638016",
+        "verifiedAt": "2026-12-18T01:28:59+00:00",
+        "quoteSHA256": "018411290ce4a29cc1f9244b0d33abdc8eb817b8c41db3855a8ea630af93efd3"
+      },
+      "contentHash": "ad4e2b095e0361f11f41782a934c46f2aa87f711536c3e34ef0d0441ab484e7d"
+    },
     {
       "id": "original-7faedcdea31d249f9e86",
       "kind": "original",
@@ -1879,5 +1909,5 @@
     }
   ],
   "verificationErrors": [],
-  "totalOriginalsPublished": 45
+  "totalOriginalsPublished": 46
 }
