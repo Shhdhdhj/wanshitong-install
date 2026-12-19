@@ -1,12 +1,42 @@
 {
   "schemaVersion": 2,
   "mode": "daily-originals",
-  "publishedFor": "2026-12-18",
-  "publishedAt": "2026-12-18T01:28:59+00:00",
-  "currentId": "original-ad4e2b095e0361f11f41",
+  "publishedFor": "2026-12-19",
+  "publishedAt": "2026-12-19T01:15:16+00:00",
+  "currentId": "original-94096bc501041b404b05",
   "isReview": false,
   "libraryNotice": "每天联网发现并发布一篇未发布过的原文，按原文内容去重；不自动生成翻译或解读。现有12篇详解保留。来源失败或暂未发现新篇时保留上次内容，不循环冒充新篇。手机仅缓存最近内容，历史去重记录保存在网站任务中。",
   "cards": [
+    {
+      "id": "original-94096bc501041b404b05",
+      "kind": "original",
+      "category": "金刚经",
+      "title": "金剛般若波羅蜜經 (鳩摩羅什)（节选） · 一相無相分第九『只此一相，本來無形』",
+      "author": "鸠摩罗什译",
+      "work": "金剛般若波羅蜜經 (鳩摩羅什)（节选）",
+      "era": "古籍电子转录，具体时代与版本请核对来源",
+      "original": "須菩提言：「不也，世尊！何以故？實無有法名阿羅漢。\n世尊！若阿羅漢作是念：『我得阿羅漢道』即為著我、人、眾生、壽者。\n世尊！佛說我得無諍三昧，人中最為第一，是第一離欲阿羅漢。\n世尊！我不作是念：『我是離欲阿羅漢。』\n世尊！我若作是念：『我得阿羅漢道。』世尊則不說須菩提是樂阿蘭那行者。\n以須菩提實無所行，而名須菩提，是樂阿蘭那行。」",
+      "translation": [],
+      "sections": [],
+      "editedAt": "2026-12-19",
+      "commentaryAuthor": "原文自动选编",
+      "commentaryNotice": "此页仅摘取来源原文，未生成翻译、解读或名家评论。",
+      "question": "",
+      "minutes": 1,
+      "source": {
+        "type": "wikisource",
+        "page": "金剛般若波羅蜜經 (鳩摩羅什)",
+        "url": "https://zh.wikisource.org/wiki/%E9%87%91%E5%89%9B%E8%88%AC%E8%8B%A5%E6%B3%A2%E7%BE%85%E8%9C%9C%E7%B6%93%20%28%E9%B3%A9%E6%91%A9%E7%BE%85%E4%BB%80%29",
+        "label": "维基文库 · 古籍电子转录",
+        "license": "古代原文属公有领域；电子转录与页面信息依维基文库许可",
+        "revision": "2621253",
+        "sourceUpdatedAt": "2025-11-22T15:03:26Z",
+        "snapshotURL": "https://zh.wikisource.org/w/index.php?oldid=2621253",
+        "verifiedAt": "2026-12-19T01:15:16+00:00",
+        "quoteSHA256": "419a7e20e54516ac9be4af25fba8d3b96ad7f0ced548ebf481b4fd7464407f78"
+      },
+      "contentHash": "94096bc501041b404b05f11fe58681de22be1acaaf9ba7c7f57802b4436f2fb6"
+    },
     {
       "id": "original-ad4e2b095e0361f11f41",
       "kind": "original",
@@ -1909,5 +1939,5 @@
     }
   ],
   "verificationErrors": [],
-  "totalOriginalsPublished": 46
+  "totalOriginalsPublished": 47
 }
