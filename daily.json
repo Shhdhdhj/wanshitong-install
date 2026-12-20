@@ -1,12 +1,41 @@
 {
   "schemaVersion": 2,
   "mode": "daily-originals",
-  "publishedFor": "2026-12-19",
-  "publishedAt": "2026-12-19T01:15:16+00:00",
-  "currentId": "original-94096bc501041b404b05",
+  "publishedFor": "2026-12-20",
+  "publishedAt": "2026-12-20T00:54:18+00:00",
+  "currentId": "original-67a407bc1a95252ced7c",
   "isReview": false,
   "libraryNotice": "每天联网发现并发布一篇未发布过的原文，按原文内容去重；不自动生成翻译或解读。现有12篇详解保留。来源失败或暂未发现新篇时保留上次内容，不循环冒充新篇。手机仅缓存最近内容，历史去重记录保存在网站任务中。",
   "cards": [
+    {
+      "id": "original-67a407bc1a95252ced7c",
+      "kind": "original",
+      "category": "声学 / NVH",
+      "title": "University Physics Volume 1 · 17-2-speed-of-sound · 17-2-speed-of-sound",
+      "author": "Samuel J. Ling、Jeff Sanny、William Moebs",
+      "work": "University Physics Volume 1 · 17-2-speed-of-sound",
+      "era": "OpenStax 现代物理教材",
+      "original": "Although sound waves in a fluid are longitudinal, sound waves in a solid travel both as longitudinal waves and transverse waves. Seismic waves, which are essentially sound waves in Earth’s crust produced by earthquakes, are an interesting example of how the speed of sound depends on the rigidity of the medium. Earthquakes produce both longitudinal and transverse waves, and these travel at different speeds. The bulk modulus of granite is greater than its shear modulus. For that reason, the speed of longitudinal or pressure waves (P-waves) in earthquakes in granite is significantly higher than the speed of transverse or shear waves (S-waves). Both types of earthquake waves travel slower in less rigid material, such as sediments. P-waves have speeds of 4 to 7 km/s, and S-waves range in speed from 2 to 5 km/s, both being faster in more rigid material. The P-wave gets progressively farther ahead of the S-wave as they travel through Earth’s crust. The time between the P- and S-waves is routinely used to determine the distance to their source, the epicenter of the earthquake. Because S-waves do not pass through the liquid core, two shadow regions are produced (Figure 17.11).",
+      "translation": [],
+      "sections": [],
+      "editedAt": "2026-12-20",
+      "commentaryAuthor": "原文自动选编",
+      "commentaryNotice": "此页仅摘取来源原文，未生成翻译、解读或名家评论。",
+      "question": "",
+      "minutes": 3,
+      "source": {
+        "type": "html",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound",
+        "label": "OpenStax · University Physics Volume 1",
+        "license": "CC BY 4.0；Samuel J. Ling、Jeff Sanny、William Moebs",
+        "revision": null,
+        "sourceUpdatedAt": null,
+        "snapshotURL": "https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound",
+        "verifiedAt": "2026-12-20T00:54:18+00:00",
+        "quoteSHA256": "9c1804adb3f502477a624e8cf78538c5da7cf2d7f6679076000dfb63e9fc33cf"
+      },
+      "contentHash": "67a407bc1a95252ced7cc4b7caf0ef17925cd2d75aa42ad22abddbe57053414d"
+    },
     {
       "id": "original-94096bc501041b404b05",
       "kind": "original",
@@ -1939,5 +1968,5 @@
     }
   ],
   "verificationErrors": [],
-  "totalOriginalsPublished": 47
+  "totalOriginalsPublished": 48
 }
