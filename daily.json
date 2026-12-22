@@ -1,12 +1,42 @@
 {
   "schemaVersion": 2,
   "mode": "daily-originals",
-  "publishedFor": "2026-12-21",
-  "publishedAt": "2026-12-21T01:13:59+00:00",
-  "currentId": "original-7d80d9edabb130bc2154",
+  "publishedFor": "2026-12-22",
+  "publishedAt": "2026-12-22T03:19:02+00:00",
+  "currentId": "original-c036a54a6a1393697399",
   "isReview": false,
   "libraryNotice": "每天联网发现并发布一篇未发布过的原文，按原文内容去重；不自动生成翻译或解读。现有12篇详解保留。来源失败或暂未发现新篇时保留上次内容，不循环冒充新篇。手机仅缓存最近内容，历史去重记录保存在网站任务中。",
   "cards": [
+    {
+      "id": "original-c036a54a6a1393697399",
+      "kind": "original",
+      "category": "王阳明",
+      "title": "傳習錄/卷上（节选） · 6",
+      "author": "王守仁及门人；该段具体题署见原书",
+      "work": "傳習錄/卷上（节选）",
+      "era": "古籍电子转录，具体时代与版本请核对来源",
+      "original": "先生曰：「性是心之體，天是性之原，盡心即是盡性。惟天下至誠，為能盡其性，知天地之化育。『存心』者，心有未盡也。『知天』，如『知州』、『知縣』之『知』，是自己分上事，己與天為一。『事天』如子之事父，臣之事君，須是恭敬奉承，然後能無失，尚與天為二，此便是聖贀之別。至於夭壽不貳其心，乃是教學者一心為善，不可以窮通夭壽之故，便把為善的心變動了，只去修身以俟命，見得窮通壽夭有個命在，我亦不必以此動心。『事天』雖與天為二，已自見得個天在面前；『俟命』便是未曾見面，在此等候相似，此便是初學立心之始，有個困勉的意在。今卻倒做了，所以使學者無下手處。」",
+      "translation": [],
+      "sections": [],
+      "editedAt": "2026-12-22",
+      "commentaryAuthor": "原文自动选编",
+      "commentaryNotice": "此页仅摘取来源原文，未生成翻译、解读或名家评论。",
+      "question": "",
+      "minutes": 1,
+      "source": {
+        "type": "wikisource",
+        "page": "傳習錄/卷上",
+        "url": "https://zh.wikisource.org/wiki/%E5%82%B3%E7%BF%92%E9%8C%84/%E5%8D%B7%E4%B8%8A",
+        "label": "维基文库 · 古籍电子转录",
+        "license": "古代原文属公有领域；电子转录与页面信息依维基文库许可",
+        "revision": "2603592",
+        "sourceUpdatedAt": "2025-10-05T05:47:40Z",
+        "snapshotURL": "https://zh.wikisource.org/w/index.php?oldid=2603592",
+        "verifiedAt": "2026-12-22T03:19:02+00:00",
+        "quoteSHA256": "3eb59562caace63dd247c34d01253ad0e5abc68e8363169c2e6994e0a7484907"
+      },
+      "contentHash": "c036a54a6a1393697399399ca8b2a08476fe5f2bbb661bbb5db8ec34d80133a4"
+    },
     {
       "id": "original-7d80d9edabb130bc2154",
       "kind": "original",
@@ -1410,36 +1440,6 @@
       "contentHash": "a4fbc06d69c97b87ec92eeb56fb4c2ff8effd44ae02ad9aebcfb5078f04a1550"
     },
     {
-      "id": "original-3e0609240ecdd03f39e7",
-      "kind": "original",
-      "category": "明代历史",
-      "title": "明史/卷1（节选） · 正文",
-      "author": "张廷玉等奉敕编修（清修《明史》）",
-      "work": "明史/卷1（节选）",
-      "era": "古籍电子转录，具体时代与版本请核对来源",
-      "original": "太祖開天行道肇紀立極大聖至神仁文義武俊德成功高皇帝，諱元璋，字國瑞，姓朱氏。先世家沛，徙句容，再徙泗州。父世珍，始徙濠州之鍾離。生四子，太祖其季也。母陳氏。方娠，夢神授藥一丸，置掌中有光，吞之寤，口餘香氣。及產，紅光滿室。自是，夜數有光起。鄰里望見，驚以為火，輒奔救，至則無有。比長，姿貌雄傑，奇骨貫頂。志意廓然，人莫能測。",
-      "translation": [],
-      "sections": [],
-      "editedAt": "2026-11-02",
-      "commentaryAuthor": "原文自动选编",
-      "commentaryNotice": "此页仅摘取来源原文，未生成翻译、解读或名家评论。",
-      "question": "",
-      "minutes": 1,
-      "source": {
-        "type": "wikisource",
-        "page": "明史/卷1",
-        "url": "https://zh.wikisource.org/wiki/%E6%98%8E%E5%8F%B2/%E5%8D%B71",
-        "label": "维基文库 · 古籍电子转录",
-        "license": "古代原文属公有领域；电子转录与页面信息依维基文库许可",
-        "revision": "2594614",
-        "sourceUpdatedAt": "2025-08-30T13:14:51Z",
-        "snapshotURL": "https://zh.wikisource.org/w/index.php?oldid=2594614",
-        "verifiedAt": "2026-11-02T01:29:51+00:00",
-        "quoteSHA256": "fcc8d4ecf4188cacd8c620291bdc9b6578fbadbcae5a2c1922bc0e1382015323"
-      },
-      "contentHash": "3e0609240ecdd03f39e7ea9805eeedfb482d4f256fa41286d24ad210de3a0f0d"
-    },
-    {
       "id": "poem-wangwei-rain",
       "category": "诗词",
       "title": "山居秋暝：动静之间的山中生活",
@@ -1968,5 +1968,5 @@
     }
   ],
   "verificationErrors": [],
-  "totalOriginalsPublished": 49
+  "totalOriginalsPublished": 50
 }

@@ -256,6 +256,10 @@
     "7d80d9edabb130bc21548ec9fdf4643ca420fa3b68a5c84354fde866af740107": {
       "id": "original-7d80d9edabb130bc2154",
       "date": "2026-12-21"
+    },
+    "c036a54a6a1393697399399ca8b2a08476fe5f2bbb661bbb5db8ec34d80133a4": {
+      "id": "original-c036a54a6a1393697399",
+      "date": "2026-12-22"
     }
   },
   "editions": {
@@ -307,7 +311,8 @@
     "2026-12-18": "original-ad4e2b095e0361f11f41",
     "2026-12-19": "original-94096bc501041b404b05",
     "2026-12-20": "original-67a407bc1a95252ced7c",
-    "2026-12-21": "original-7d80d9edabb130bc2154"
+    "2026-12-21": "original-7d80d9edabb130bc2154",
+    "2026-12-22": "original-c036a54a6a1393697399"
   },
   "cursors": {
     "诗词": 10,
