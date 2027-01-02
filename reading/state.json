@@ -300,6 +300,10 @@
     "5b88bb5cc99526e61c52bb36880186d2bdeb05c34c870bf2e87ec912d19e889a": {
       "id": "original-5b88bb5cc99526e61c52",
       "date": "2027-01-01"
+    },
+    "9da2bf1d5ed643ecc10e1fcc62e1399a4818289bc090aef85f7703fc8ff7046a": {
+      "id": "original-9da2bf1d5ed643ecc10e",
+      "date": "2027-01-02"
     }
   },
   "editions": {
@@ -362,10 +366,11 @@
     "2026-12-29": "original-0a0f1f37f4e4b2a2b937",
     "2026-12-30": "original-0f077f3005f86d52db60",
     "2026-12-31": "original-3f0640fd3432955588b0",
-    "2027-01-01": "original-5b88bb5cc99526e61c52"
+    "2027-01-01": "original-5b88bb5cc99526e61c52",
+    "2027-01-02": "original-9da2bf1d5ed643ecc10e"
   },
   "cursors": {
-    "诗词": 11,
+    "诗词": 12,
     "明代历史": 0,
     "王阳明": 0,
     "禅宗": 0,

@@ -1,12 +1,42 @@
 {
   "schemaVersion": 2,
   "mode": "daily-originals",
-  "publishedFor": "2027-01-01",
-  "publishedAt": "2027-01-01T02:42:26+00:00",
-  "currentId": "original-5b88bb5cc99526e61c52",
+  "publishedFor": "2027-01-02",
+  "publishedAt": "2027-01-02T02:40:29+00:00",
+  "currentId": "original-9da2bf1d5ed643ecc10e",
   "isReview": false,
   "libraryNotice": "每天联网发现并发布一篇未发布过的原文，按原文内容去重；不自动生成翻译或解读。现有12篇详解保留。来源失败或暂未发现新篇时保留上次内容，不循环冒充新篇。手机仅缓存最近内容，历史去重记录保存在网站任务中。",
   "cards": [
+    {
+      "id": "original-9da2bf1d5ed643ecc10e",
+      "kind": "original",
+      "category": "诗词",
+      "title": "初發揚子寄元大校書",
+      "author": "韋應物",
+      "work": "初發揚子寄元大校書",
+      "era": "古籍电子转录，具体时代与版本请核对来源",
+      "original": "悽悽去親愛，泛泛入煙霧。\n歸棹洛陽人，殘鐘廣陵樹。\n今朝此爲別，何處還相遇。\n世事波上舟，沿洄安得住。",
+      "translation": [],
+      "sections": [],
+      "editedAt": "2027-01-02",
+      "commentaryAuthor": "原文自动选编",
+      "commentaryNotice": "此页仅摘取来源原文，未生成翻译、解读或名家评论。",
+      "question": "",
+      "minutes": 1,
+      "source": {
+        "type": "wikisource",
+        "page": "初發揚子寄元大校書",
+        "url": "https://zh.wikisource.org/wiki/%E5%88%9D%E7%99%BC%E6%8F%9A%E5%AD%90%E5%AF%84%E5%85%83%E5%A4%A7%E6%A0%A1%E6%9B%B8",
+        "label": "维基文库 · 古籍电子转录",
+        "license": "古代原文属公有领域；电子转录与页面信息依维基文库许可",
+        "revision": "1982204",
+        "sourceUpdatedAt": "2020-11-02T08:17:45Z",
+        "snapshotURL": "https://zh.wikisource.org/w/index.php?oldid=1982204",
+        "verifiedAt": "2027-01-02T02:40:29+00:00",
+        "quoteSHA256": "338f29fbda1fe4a9d3eaadabddc324258d1c0a2aa666afbed29c447c01291d98"
+      },
+      "contentHash": "9da2bf1d5ed643ecc10e1fcc62e1399a4818289bc090aef85f7703fc8ff7046a"
+    },
     {
       "id": "original-5b88bb5cc99526e61c52",
       "kind": "original",
@@ -1410,36 +1440,6 @@
       "contentHash": "13500d8c60e05df3f4f032fdfcc2d46663cf5c6d5ae2fc33b7d348425abf8f1f"
     },
     {
-      "id": "original-6a8b01f75687edfc3361",
-      "kind": "original",
-      "category": "诗词",
-      "title": "九月九日憶山東兄弟",
-      "author": "王維",
-      "work": "九月九日憶山東兄弟",
-      "era": "古籍电子转录，具体时代与版本请核对来源",
-      "original": "獨在異鄉異客，每逢佳節倍思親。\n遙知兄弟登高處，遍插茱萸少一人。",
-      "translation": [],
-      "sections": [],
-      "editedAt": "2026-11-13",
-      "commentaryAuthor": "原文自动选编",
-      "commentaryNotice": "此页仅摘取来源原文，未生成翻译、解读或名家评论。",
-      "question": "",
-      "minutes": 1,
-      "source": {
-        "type": "wikisource",
-        "page": "九月九日憶山東兄弟",
-        "url": "https://zh.wikisource.org/wiki/%E4%B9%9D%E6%9C%88%E4%B9%9D%E6%97%A5%E6%86%B6%E5%B1%B1%E6%9D%B1%E5%85%84%E5%BC%9F",
-        "label": "维基文库 · 古籍电子转录",
-        "license": "古代原文属公有领域；电子转录与页面信息依维基文库许可",
-        "revision": "12232633",
-        "sourceUpdatedAt": "2026-10-28T16:05:25Z",
-        "snapshotURL": "https://zh.wikisource.org/w/index.php?oldid=12232633",
-        "verifiedAt": "2026-11-13T02:37:07+00:00",
-        "quoteSHA256": "ca3f9be78c638db4a1f403e23ef18881278eac4acdb4c19f790251543e4b28fd"
-      },
-      "contentHash": "6a8b01f75687edfc3361b8fa4a077db5390e13e2674b56487ee72144b22da93a"
-    },
-    {
       "id": "poem-wangwei-rain",
       "category": "诗词",
       "title": "山居秋暝：动静之间的山中生活",
@@ -1968,5 +1968,5 @@
     }
   ],
   "verificationErrors": [],
-  "totalOriginalsPublished": 60
+  "totalOriginalsPublished": 61
 }
